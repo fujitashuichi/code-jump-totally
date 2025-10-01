@@ -11,8 +11,8 @@
 <body>
     <div class="container">
         <header id="header">
-            <h1 class="site-title">TOTALLY</h1>
-            <div>
+            <h1 class="site-title"><img src="./img/logo.svg" alt=""></h1>
+            <div class="nav-group">
                 <nav class="menu">
                     <ul>
                         <li><a href="#">ALL</a></li>
@@ -37,33 +37,34 @@
                 <h2 class="item-name">TOTALLY Short Sleeve Shirt</h2>
                 <p class="item-detail">Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique fugit fuga consectetur doloremque harum sed at est nesciunt cumque corrupti? Tempore, delectus cupiditate tenetur velit commodi nihil deserunt officia voluptatum.</p>
                 <p class="price">￥9,999 +tax</p>
-                <table id="order-items">
-                    <thead>
-                        <tr>
-                            <th scope="col">Color</th>
-                            <th scope="col">Size</th>
-                            <th scope="col"></th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <th scope="row">White</th>
-                            <th>S</th>
-                            <td><input type="number" min="0" max="99" value="0"></td>
-                        </tr>
-                        <tr>
-                            <th scope="row">White</th>
-                            <th>M</th>
-                            <td><input type="number" min="0" max="99" value="0"></td>
-                        </tr>
-                        <tr>
-                            <th scope="row">White</th>
-                            <th>L</th>
-                            <td><input type="number" min="0" max="99" value="0"></td>
-                        </tr>
-                    </tbody>
-                </table>
-                <button type="submit">ADD TO CART</button>
+                <form action="">
+                    <table id="order-items">
+                        <thead>
+                            <tr>
+                                <th scope="col">Color</th>
+                                <th scope="col">Size</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">White</th>
+                                <th>S</th>
+                                <td><input type="number" min="0" max="99" placeholder="How many"></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">White</th>
+                                <th>M</th>
+                                <td><input type="number" min="0" max="99" placeholder="How many"></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">White</th>
+                                <th>L</th>
+                                <td><input type="number" min="0" max="99" placeholder="How many"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <button type="submit">ADD TO CART</button>
+                </form>
                 <table id="JIS-size-chart-unisex">
                     <thead>
                         <tr>
@@ -78,14 +79,17 @@
                             <th scope="row">S</th>
                             <td>99 ~ 99</td>
                             <td>99 ~ 99</td>
+                            <td>99 ~ 99</td>
                         </tr>
                         <tr>
                             <th scope="row">M</th>
                             <td>99 ~ 99</td>
                             <td>99 ~ 99</td>
+                            <td>99 ~ 99</td>
                         </tr>
                         <tr>
                             <th scope="row">L</th>
+                            <td>99 ~ 99</td>
                             <td>99 ~ 99</td>
                             <td>99 ~ 99</td>
                         </tr>
